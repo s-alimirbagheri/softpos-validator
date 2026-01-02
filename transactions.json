@@ -1,0 +1,76 @@
+{
+  "transactions": [
+    {
+      "id": "1",
+      "amount": "25.50",
+      "currency": "USD",
+      "status": "SUCCESS",
+      "device": "ios"
+    },
+    {
+      "id": "2",
+      "amount": "-10",
+      "currency": "cad",
+      "status": "SUCCESS",
+      "device": "android"
+    },
+    {
+      "id": "",
+      "amount": "100",
+      "currency": "usd",
+      "status": "SUCCESS",
+      "device": "windows"
+    },
+    {
+      "id": "4",
+      "amount": "abc",
+      "currency": "usd",
+      "status": "SUCCESS",
+      "device": "ios"
+    },
+    {
+      "id": "5",
+      "amount": "50",
+      "currency": "eur",
+      "status": "SUCCESS",
+      "device": "ios"
+    },
+    {
+      "id": "6",
+      "amount": "30",
+      "currency": "usd",
+      "status": "FAILED",
+      "device": "ios"
+    },
+    {
+      "id": "7",
+      "amount": "70",
+      "currency": "usd",
+      "status": "SUCCESS",
+      "device": null
+    },
+    {
+      "id": "8",
+      "amount": "80",
+      "currency": "usd",
+      "status": "SUCCESS",
+      "device": "ios",
+      "extra_key": "should_fail_schema"
+    },
+    {
+      "ID": "9",
+      "Amount": "90",
+      "Currency": "CAD",
+      "Status": "SUCCESS",
+      "Device": "ANDROID"
+    },
+    {
+      "id": "10",
+      "amount": "100",
+      "currency": "usd",
+      "status": "SUCCESS",
+      "device": "ios",
+      "id": "duplicate"
+    }
+  ]
+}
